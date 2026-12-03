@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "code": "8112",
+    "name": "至上",
+    "ticker": "8112.TW",
+    "right_trigger": 80.2,
+    "scan_date": "2026-12-03",
+    "grade_badge": "🟢 標準深蹲 (B級)",
+    "trust_7d": 1487
+  }
+]
