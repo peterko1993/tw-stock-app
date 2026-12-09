@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "code": "6271",
+    "name": "同欣電",
+    "ticker": "6271.TW",
+    "right_trigger": 209.0,
+    "scan_date": "2026-12-10",
+    "grade_badge": "🟢 標準深蹲 (B級)",
+    "trust_7d": 2272
+  },
+  {
+    "code": "2049",
+    "name": "上銀",
+    "ticker": "2049.TW",
+    "right_trigger": 315.0,
+    "scan_date": "2026-12-10",
+    "grade_badge": "🟢 標準深蹲 (B級)",
+    "trust_7d": 755
+  },
+  {
+    "code": "3035",
+    "name": "智原",
+    "ticker": "3035.TW",
+    "right_trigger": 182.0,
+    "scan_date": "2026-12-10",
+    "grade_badge": "🟢 標準深蹲 (B級)",
+    "trust_7d": 356
+  }
+]
