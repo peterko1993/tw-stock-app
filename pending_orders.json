@@ -1,29 +1,20 @@
 [
   {
-    "code": "2345",
-    "name": "智邦",
-    "ticker": "2345.TW",
-    "right_trigger": 1640.0,
-    "scan_date": "2026-12-15",
-    "grade_badge": "🟢 標準深蹲 (B級)",
-    "trust_7d": 6567
-  },
-  {
     "code": "2006",
     "name": "東和鋼鐵",
     "ticker": "2006.TW",
-    "right_trigger": 87.6,
-    "scan_date": "2026-12-15",
+    "right_trigger": 86.0,
+    "scan_date": "2026-12-16",
     "grade_badge": "🟢 標準深蹲 (B級)",
-    "trust_7d": 1293
+    "trust_7d": 1457
   },
   {
     "code": "9939",
     "name": "宏全",
     "ticker": "9939.TW",
-    "right_trigger": 124.0,
-    "scan_date": "2026-12-15",
+    "right_trigger": 123.0,
+    "scan_date": "2026-12-16",
     "grade_badge": "🟢 標準深蹲 (B級)",
-    "trust_7d": 505
+    "trust_7d": 472
   }
 ]
